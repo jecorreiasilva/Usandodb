@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cod:"/>
+
+    <EditText
+        android:id="@+id/etCod"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nome:"/>
+
+    <EditText
+        android:id="@+id/etNome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textCapWords"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Telefone:"/>
+
+    <EditText
+        android:id="@+id/etTelefone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textCapWords"/>
+
+    <Button
+        android:id="@+id/etbtIncluir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="Incluir"/>
+
+    <Button
+        android:id="@+id/etbtAlterar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="Alterar"/>
+
+    <Button
+        android:id="@+id/etbtExcluir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="Excluir"/>
+
+    <Button
+        android:id="@+id/etbtExcluir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="Pesquisar"/>
+
+    <Button
+        android:id="@+id/etbtExcluir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="Listar"/>
+
+
+</LinearLayout>
